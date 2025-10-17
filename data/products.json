@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Leather Handbag",
+    "price": 120,
+    "category": "Bags",
+    "description": "High-quality leather handbag perfect for daily use.",
+    "images": ["/images/bag1.jpg", "/images/bag2.jpg"]
+  },
+  {
+    "id": "2",
+    "name": "Running Shoes",
+    "price": 80,
+    "category": "Shoes",
+    "description": "Comfortable shoes for running and everyday use.",
+    "images": ["/images/shoes1.jpg", "/images/shoes2.jpg"]
+  },
+  {
+    "id": "3",
+    "name": "Denim Jacket",
+    "price": 60,
+    "category": "Clothing",
+    "description": "Classic denim jacket for all seasons.",
+    "images": ["/images/jacket1.jpg", "/images/jacket2.jpg"]
+  },
+  {
+    "id": "4",
+    "name": "Backpack",
+    "price": 50,
+    "category": "Bags",
+    "description": "Durable backpack for school or travel.",
+    "images": ["/images/backpack1.jpg", "/images/backpack2.jpg"]
+  },
+  {
+    "id": "5",
+    "name": "Casual Sneakers",
+    "price": 70,
+    "category": "Shoes",
+    "description": "Stylish casual sneakers for daily wear.",
+    "images": ["/images/sneakers1.jpg", "/images/sneakers2.jpg"]
+  }
+]
